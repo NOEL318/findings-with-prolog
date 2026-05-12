@@ -1,0 +1,12 @@
+{
+  "id": "pdf-user",
+  "description": "Fan de ciencia ficción dura, viajes en el tiempo y narrativas cerebrales.",
+  "favorite_genres": ["Sci-Fi"],
+  "language": "en",
+  "year_min": 2000,
+  "year_max": 2025,
+  "history": [
+    {"movie_id": "m1", "rating": 5.0},
+    {"movie_id": "m3", "rating": 4.0}
+  ]
+}

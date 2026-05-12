@@ -1,0 +1,29 @@
+[
+  {
+    "id": "scifi-fan",
+    "name": "Fan de Sci-Fi",
+    "description": "Fan de ciencia ficción dura, viajes en el tiempo, distopías y exploración espacial. Disfruta narrativas cerebrales con ideas grandes.",
+    "favorite_genres": ["Sci-Fi", "Action"],
+    "language": "en",
+    "year_min": 2000,
+    "year_max": 2025
+  },
+  {
+    "id": "romance-lover",
+    "name": "Amante del romance",
+    "description": "Le encantan las historias de amor, los dramas emocionales y los personajes que evolucionan a lo largo de los años.",
+    "favorite_genres": ["Romance", "Drama"],
+    "language": "en",
+    "year_min": 1990,
+    "year_max": 2025
+  },
+  {
+    "id": "auteur",
+    "name": "Cinéfilo de autor",
+    "description": "Aprecia el cine de autor, dramas musicales y películas con dirección distintiva. Prefiere obras con ambición artística.",
+    "favorite_genres": ["Drama", "Music"],
+    "language": "en",
+    "year_min": 1970,
+    "year_max": 2025
+  }
+]
